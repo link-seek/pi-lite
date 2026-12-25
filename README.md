@@ -1,5 +1,11 @@
 # Pi harness
 
+> **状态：休眠（2026-11 起）。** 本仓 `src/server.ts` / `src/client.tsx` 的模型仍是已到期的
+> `opencode-go/muse-spark-1.3-contributor`。恢复前先迁到 `deepseek-v4.1-flash-eco`
+> @ `https://amr-link.open-design.ai/v1`（key `OPENDESIGN_KEY`），改用 Workers AI 也可以。
+> 未迁移前不要 dispatch `deploy`。
+
+
 An example that runs [`@earendil-works/pi-durable`](https://github.com/earendil-works/pi/tree/main/packages/durable),
 pi's durable agent harness, inside a Durable Object. `PiHarness` and the
 session store come from `agents/harness/pi`, and the model provider from
